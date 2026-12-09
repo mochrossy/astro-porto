@@ -2,8 +2,9 @@
 title: "From Laragon to DDEV: Push-to-Deploy a Laravel Site to Shared Hosting with GitHub Actions"
 description: "How I moved my Laravel development from Windows and Laragon to Ubuntu with DDEV, then set up push-to-deploy with GitHub Actions to a cPanel shared hosting, including every error I hit along the way."
 publishedAt: 2026-12-08
-tags: ["laravel", "ddev", "github-actions", "deployment", "ubuntu", "cpanel"]
+tags: ["laravel", "ddev", "github-actions", "deployment", "ubuntu", "cpanel", "documentation" ]
 lang: "en"
+category: "Documenter"
 cover: "/images/blog/deploy_workflow.png"
 draft: false
 ---

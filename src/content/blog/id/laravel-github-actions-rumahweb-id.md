@@ -3,6 +3,7 @@ title: "Dari Laragon ke DDEV: Deploy Otomatis Situs Laravel ke Shared Hosting de
 description: "Cerita memindahkan pengembangan Laravel dari Windows dan Laragon ke Ubuntu dengan DDEV, lalu membuat deploy otomatis lewat GitHub Actions ke shared hosting cPanel, lengkap dengan semua error yang saya temui."
 publishedAt: 2026-12-08
 tags: ["laravel", "ddev", "github-actions", "deployment", "ubuntu", "cpanel"]
+category: "Documenter"
 cover: "/images/blog/deploy_workflow.png"
 draft: false
 ---
